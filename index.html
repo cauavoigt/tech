@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>FrostTech - Soluções Digitais</title>
+    <style>
+        :root {
+            --gelo-claro: #f4f7fa;
+            --gelo-medio: #e6ebf0;
+            --gelo-escuro: #c7d1db;
+            --cinza-texto: #444;
+            --azul-suave: #8bb3d9;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--gelo-claro);
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: var(--cinza-texto);
+        }
+
+        header {
+            background: linear-gradient(to right, var(--gelo-medio), var(--gelo-escuro));
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 16px;
+        }
+
+        nav {
+            background-color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            border-bottom: 1px solid var(--gelo-escuro);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--cinza-texto);
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.05);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #2e3a45;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .card {
+            background-color: var(--gelo-medio);
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid var(--gelo-escuro);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            background-color: var(--gelo-escuro);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: var(--gelo-medio);
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FrostTech</h1>
+    <p>Soluções Digitais com um toque de inovação</p>
+</header>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#">Serviços</a>
+    <a href="#">Portfólio</a>
+    <a href="#">Contato</a>
+</nav>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Sobre Nós</h2>
+        <p>A FrostTech é uma microempresa especializada em desenvolvimento digital.
+           Criada para oferecer soluções simples e eficientes, buscamos sempre entregar
+           resultados modernos e funcionais.</p>
+    </div>
+
+    <div class="section">
+        <h2>Nossos Serviços</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Sites Responsivos</h3>
+                <p>Criação de sites que funcionam bem em qualquer dispositivo.</p>
+            </div>
+            <div class="card">
+                <h3>Identidade Visual</h3>
+                <p>Layouts simples, minimalistas e atraentes para sua marca.</p>
+            </div>
+            <div class="card">
+                <h3>Consultoria</h3>
+                <p>Orientação básica sobre design e tecnologia para pequenos negócios.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Contato</h2>
+        <p>Entre em contato conosco para conversar sobre seu projeto.</p>
+        <p>Email: contato@frosttech.com</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Site criado em 2023 como parte de um projeto guiado.</p>
+</footer>
+
+</body>
+</html>
